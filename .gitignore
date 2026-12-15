@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Virtual environment & cache Python
 .venv/
 venv/
@@ -16,3 +17,10 @@ Thumbs.db
 *.egg-info/
 dist/
 build/
+=======
+# Object file
+*.o
+
+# Ada Library Information
+*.ali
+>>>>>>> 4bd62ec37d3ff32080582a71c3e3aa4b28314fc9
