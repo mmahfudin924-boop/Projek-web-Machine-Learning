@@ -1,0 +1,18 @@
+# Virtual environment & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Artefak build / lingkungan (opsional jika tidak ingin diunggah)
+*.egg-info/
+dist/
+build/
