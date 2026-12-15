@@ -1,9 +1,13 @@
+import os
 import joblib
 import numpy as np
 from flask import Flask, render_template, request
 
 app = Flask(__name__)
-model = joblib.load("model_sales.joblib")
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_PATH = os.path.join(BASE_DIR, "model_sales.joblib")
+model = joblib.load(MODEL_PATH)
 
 
 @app.route("/", methods=["GET", "POST"])
@@ -29,4 +33,4 @@ def index():
 
 
 if __name__ == "__main__":
-  app.run(debug=True)
+  app.run(debug=False)
